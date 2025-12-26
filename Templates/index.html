@@ -1,0 +1,94 @@
+{% load static %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny | Portfolio</title>
+
+    <!-- Correct static CSS link -->
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>RAHUL</h1>
+        <p>Python | Django | AI-ML Enthusiast</p>
+    </header>
+
+
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+ <img src="{% static 'passport.jpg' %}" 
+         alt="Sunny Profile" 
+         width="250">
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a B.Tech student passionate about web development and machine learning.
+            I enjoy building real-world projects using Python, Django, and modern web technologies.
+        </p>
+    </section>
+
+    
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>Django</li>
+            <li>HTML & CSS</li>
+            
+            <li>Machine Learning</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Automated Bone Fracture Analysis</h3>
+            <p>
+                AI-based system using neural networks to detect bone fractures
+                from medical images, improving diagnosis accuracy.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Student Management System</h3>
+            <p>
+                Web application developed using Django to manage student records.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: sunny@example.com</p>
+        <p>GitHub: github.com/sunny</p>
+        <p>LinkedIn: linkedin.com/in/sunny</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Sunny. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+{% endblock %}
