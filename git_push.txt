@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "https://github.com/rahulponnamalla3-boop/TemplateProject1"
+git status
+git remote add origin "https://github.com/rahulponnamalla3-boop/TemplateProject1"
+git push origin main
